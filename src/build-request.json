@@ -1,0 +1,83 @@
+{
+  "kind": "build_request",
+  "title": "Default name to Mansvi, add longer post-Yes love confirmation, and make UI more loving",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Default the displayed name in the Valentine proposal to \"Mansvi\" when the URL query parameter `name` is not provided (continue to use `?name=...` when present).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "Add name like Mansvi"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the page is opened without `?name=...`, the proposal headline displays \"Mansvi\" as the name (e.g., \"Mansvi ❤️\" followed by the proposal question).",
+        "When the page is opened with `?name=Manasvi`, the UI continues to display the provided query-string name instead of the default."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Expand the post-Yes screen content to include a longer, more descriptive English confirmation message about saying yes to love, and incorporate the displayed name (query param or default) in that confirmation text.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "after clicking yes in next page write more description about the confirmation of yes for love"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking \"Yes\", the screen shows a multi-sentence confirmation message (not just a single short line).",
+        "The confirmation message includes the displayed name (from `?name=` if present, otherwise the default \"Mansvi\").",
+        "All user-facing text on the post-Yes screen is in English."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Make the overall UI feel more \"loving\" by enhancing styling and motion on both the proposal screen and the post-Yes screen while preserving existing interactions (floating hearts, evasive No button, and Yes flow).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make the ui more loving"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The proposal and post-Yes screens have visibly enhanced romantic styling (e.g., softer/glow effects, refined gradients, improved typography/spacing) without removing the current layout structure (glass card + buttons).",
+        "Existing behaviors remain intact: hearts keep floating, the No button still evades hover/touch, and clicking Yes still transitions to the acceptance screen.",
+        "No changes are required to backend functionality (the app continues to run with the current empty backend actor)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui or any frontend immutablePaths listed in SYSTEM_CONTEXT.",
+    "Keep the app as a single-page React UI (no new backend requirements)."
+  ],
+  "nonGoals": [
+    "Adding new authentication flows or requiring Internet Identity login for this experience.",
+    "Changing the background audio source URL or adding new audio tracks.",
+    "Adding new pages/routes beyond the existing accepted vs non-accepted UI state."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

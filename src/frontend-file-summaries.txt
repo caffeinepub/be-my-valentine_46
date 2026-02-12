@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Valentine's Day interactive experience with default name \"Mansvi\", enhanced romantic styling with glowing effects, evasive No button, and expanded multi-paragraph confirmation message after Yes acceptance.",
+  "frontend/src/index.css": "Global styles with Poppins font, enhanced romantic animations including shimmer background, glowing title effects, fade-in content animations, and sophisticated glassmorphism with soft pink/rose shadows.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Poppins font family and custom design tokens for the Valentine's theme."
+}

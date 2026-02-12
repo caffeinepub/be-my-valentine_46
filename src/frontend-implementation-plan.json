@@ -1,0 +1,59 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine UI personalization default + longer Yes confirmation + more loving styling",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Default displayed proposal name to \"Mansvi\" when `?name=` is missing, while honoring the query param when present.",
+      "acceptanceCriteria": [
+        "When the page is opened without `?name=...`, the proposal headline displays \"Mansvi\" as the name (e.g., \"Mansvi ❤️\" followed by the proposal question).",
+        "When the page is opened with `?name=Manasvi`, the UI continues to display the provided query-string name instead of the default."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Compute a single `displayName` value derived from the `name` query param (when provided and non-empty) and otherwise default to \"Mansvi\"; update the proposal headline rendering to always show `{displayName} ❤️` followed by the proposal question."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Expand the post-Yes screen with a longer English confirmation message that includes the displayed name.",
+      "acceptanceCriteria": [
+        "After clicking \"Yes\", the screen shows a multi-sentence confirmation message (not just a single short line).",
+        "The confirmation message includes the displayed name (from `?name=` if present, otherwise the default \"Mansvi\").",
+        "All user-facing text on the post-Yes screen is in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the current short acceptance copy with a multi-sentence English confirmation paragraph that interpolates `displayName` (same value used on the proposal screen) so the message is personalized whether or not the query param is present."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Enhance romantic styling and motion on proposal and post-Yes screens while preserving existing interactions and app structure.",
+      "acceptanceCriteria": [
+        "The proposal and post-Yes screens have visibly enhanced romantic styling (e.g., softer/glow effects, refined gradients, improved typography/spacing) without removing the current layout structure (glass card + buttons).",
+        "Existing behaviors remain intact: hearts keep floating, the No button still evades hover/touch, and clicking Yes still transitions to the acceptance screen.",
+        "No changes are required to backend functionality (the app continues to run with the current empty backend actor)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add/adjust global CSS classes and keyframes to support a more romantic feel (e.g., softer glow for the glass card, gentle fade/scale-in for main content, and optional subtle background shimmer) while keeping the existing floating-heart animation intact."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply the new romantic styling/motion classes to both the proposal and post-Yes views (background, glass card, typography, buttons) without changing interaction logic (floating hearts, evasive No button, and Yes-to-accepted state transition remain unchanged)."
+        }
+      ]
+    }
+  ]
+}

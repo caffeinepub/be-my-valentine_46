@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Single-page \"Be My Valentine\" interactive web page with a glassmorphism card, Yes/No buttons (No evades), floating heart animation, and optional background music; proposal text can be personalized via URL parameter; Yes flow should show a more detailed love-confirmation/celebration screen with a more \"loving\" UI.",
+  "architectural_notes": [
+    "Implement as a single static HTML page with embedded CSS and vanilla JavaScript (no framework).",
+    "Use absolute-positioned buttons and viewport-based random positioning for the evasive No button.",
+    "Use a repeating timer (setInterval) to generate and remove floating heart DOM elements.",
+    "Use an HTML <audio> element set to autoplay+loop for background music."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-frontend-experience-that-visually-matches-the-provided-html-css-full-viewport-pink-gradient-background-centered-glassmorphism-card-and-two-pill-shaped-buttons-positioned-over-the-page",
+      "title": "Create a single-page frontend experience that visually matches the provided HTML/CSS: full-viewport pink gradient background, centered glassmorphism card, and two pill-shaped buttons positioned over the page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-proposal-text-personalization-using-the-url-query-parameter-name-e-g-name-manasvi-when-name-is-present-the-proposal-text-must-include-that-name-otherwise-show-a-default-english-proposal-prompt",
+      "title": "Implement proposal text personalization using the URL query parameter `name` (e.g., `?name=Manasvi`). When `name` is present, the proposal text must include that name; otherwise show a default English proposal prompt.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-interactive-yes-no-buttons-the-no-button-must-move-to-a-random-position-within-the-viewport-when-the-user-hovers-it-desktop-or-touches-it-mobile-the-yes-button-must-switch-the-ui-to-a-full-screen-celebration-message-state",
+      "title": "Add interactive Yes/No buttons: the No button must move to a random position within the viewport when the user hovers it (desktop) or touches it (mobile); the Yes button must switch the UI to a full-screen celebration message state.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-continuously-spawning-floating-heart-elements-that-animate-upward-across-the-viewport-using-css-keyframes-with-randomized-horizontal-position-size-and-duration-remove-hearts-after-their-animation-completes",
+      "title": "Render continuously spawning floating heart elements that animate upward across the viewport using CSS keyframes, with randomized horizontal position, size, and duration; remove hearts after their animation completes.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-looping-background-audio-that-attempts-to-autoplay-on-page-load-using-the-provided-mp3-source-url-while-ensuring-the-ui-remains-usable-even-if-the-browser-blocks-autoplay",
+      "title": "Add looping background audio that attempts to autoplay on page load using the provided MP3 source URL, while ensuring the UI remains usable even if the browser blocks autoplay.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-default-the-displayed-name-in-the-valentine-proposal-to-mansvi-when-the-url-query-parameter-name-is-not-provided-continue-to-use-name-when-present",
+      "title": "Default the displayed name in the Valentine proposal to \"Mansvi\" when the URL query parameter `name` is not provided (continue to use `?name=...` when present).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-expand-the-post-yes-screen-content-to-include-a-longer-more-descriptive-english-confirmation-message-about-saying-yes-to-love-and-incorporate-the-displayed-name-query-param-or-default-in-that-confirmation-text",
+      "title": "Expand the post-Yes screen content to include a longer, more descriptive English confirmation message about saying yes to love, and incorporate the displayed name (query param or default) in that confirmation text.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-overall-ui-feel-more-loving-by-enhancing-styling-and-motion-on-both-the-proposal-screen-and-the-post-yes-screen-while-preserving-existing-interactions-floating-hearts-evasive-no-button-and-yes-flow",
+      "title": "Make the overall UI feel more \"loving\" by enhancing styling and motion on both the proposal screen and the post-Yes screen while preserving existing interactions (floating hearts, evasive No button, and Yes flow).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a \"Be My Valentine\" single-page HTML/CSS/JS experience with gradient background and glassmorphism card showing proposal text.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add interactive Yes/No buttons: No button moves away on hover/touch; Yes replaces page content with a celebratory message screen.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add floating heart elements that spawn periodically and animate upward (CSS keyframes) across the viewport.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add looping background audio that autoplays on page load (with an MP3 source).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Personalize proposal text using a URL query parameter (e.g., ?name=...) to change the displayed name/message.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Set/add the displayed name to \"Mansvi\" (either as a default or as an example personalization) in the proposal text.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Enhance the post-Yes screen with a longer, more descriptive confirmation message about saying yes to love.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Make the overall UI feel more \"loving\" (visual/style enhancements beyond current design).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Be My Valentine",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

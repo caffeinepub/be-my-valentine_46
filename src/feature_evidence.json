@@ -1,0 +1,60 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-default-the-displayed-name-in-the-valentine-proposal-to-mansvi-when-the-url-query-parameter-name-is-not-provided-continue-to-use-name-when-present",
+      "featureTitle": "Default the displayed name in the Valentine proposal to \"Mansvi\" when the URL query parameter `name` is not provided (continue to use `?name=...` when present).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-expand-the-post-yes-screen-content-to-include-a-longer-more-descriptive-english-confirmation-message-about-saying-yes-to-love-and-incorporate-the-displayed-name-query-param-or-default-in-that-confirmation-text",
+      "featureTitle": "Expand the post-Yes screen content to include a longer, more descriptive English confirmation message about saying yes to love, and incorporate the displayed name (query param or default) in that confirmation text.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-make-the-overall-ui-feel-more-loving-by-enhancing-styling-and-motion-on-both-the-proposal-screen-and-the-post-yes-screen-while-preserving-existing-interactions-floating-hearts-evasive-no-button-and-yes-flow",
+      "featureTitle": "Make the overall UI feel more \"loving\" by enhancing styling and motion on both the proposal screen and the post-Yes screen while preserving existing interactions (floating hearts, evasive No button, and Yes flow).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
